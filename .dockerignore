@@ -1,0 +1,37 @@
+# Ignore Python files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Models and data
+models/*.pkl
+models/*.joblib
+data/*.csv
+data/*.xlsx
+
+# Logs
+logs/
+*.log
+
+# Streamlit
+.streamlit/
+
+# Environment
+.env
+.env.local
+
+# Docker
+docker-compose.override.yml
