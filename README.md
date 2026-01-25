@@ -456,12 +456,6 @@ docker-compose build --no-cache
 
 ---
 
-## 📄 License
-
-This project is provided as-is for educational purposes.
-
----
-
 ## 👨‍💻 Author Notes
 
 This project showcases production-grade machine learning practices including:
@@ -475,5 +469,5 @@ Perfect for portfolio/resume and demonstrating technical depth to recruiters!
 
 ---
 
-**Last Updated:** January 2024
+**Last Updated:** January 2026
 **Version:** 1.0.0
